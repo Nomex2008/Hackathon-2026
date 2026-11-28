@@ -1,3 +1,8 @@
+# install bun
+
+windows: powershell -c "irm bun.sh/install.ps1|iex"
+macOS & Linux: curl -fsSL https://bun.sh/install | bash
+
 # Create a new React app
 bun init --react
 
