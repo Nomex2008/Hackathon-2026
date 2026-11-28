@@ -6,13 +6,13 @@ import { Icons } from "../../assets/Icons/Icons";
 export function Header() {
     return <header className={styles.header}>
       <div className="container">
-        <div className={styles.headerBody}>
+        <h1 className={styles.headerBody}>
             <Link className={styles.headerTitle} to="/"><span>MAGENTA</span> <span className={styles.leftTitle}>AIRPORT</span></Link>
 
             <Nav/>
 
             <Icons/>
-          </div>
+          </h1>
       </div>
     </header>
 }
