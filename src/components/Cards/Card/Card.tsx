@@ -4,11 +4,10 @@ import styles from './Card.module.css';
 export interface CardProps {
   name: string;
   status: string;
-  icon: string;
   info: string;
 }
 
-export const Card: React.FC<CardProps> = ({ name, status, icon, info }) => {
+export const Card: React.FC<CardProps> = ({ name, status, info }) => {
   return (
     <div className={styles.card}>
       <h3 className={styles.name}>{name}</h3>
